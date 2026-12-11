@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shopping List</string>
+
+    <!-- Main screen -->
+    <string name="menu_stats">Statistics</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_clear">Remove bought items</string>
+    <string name="progress_bought">Bought: %1$d of %2$d</string>
+    <string name="cost_left">Left to spend: %1$s</string>
+    <string name="filter_all">All</string>
+    <string name="filter_to_buy">To buy</string>
+    <string name="filter_bought">Bought</string>
+    <string name="empty_title">The list is empty</string>
+    <string name="empty_hint">Tap «Add» to put your first item on the list</string>
+    <string name="add">Add</string>
+    <string name="item_details">%1$d × %2$s · %3$s</string>
+    <string name="deleted">«%1$s» deleted</string>
+    <string name="undo">Undo</string>
+    <string name="cleared">Bought items removed: %1$d</string>
+
+    <!-- Add / edit screen -->
+    <string name="title_add">New item</string>
+    <string name="title_edit">Edit item</string>
+    <string name="hint_name">Item name</string>
+    <string name="hint_qty">Quantity</string>
+    <string name="hint_price">Price</string>
+    <string name="label_category">Category</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_title">Delete item?</string>
+    <string name="delete_message">«%1$s» will be removed from the list.</string>
+    <string name="error_name">Enter the item name</string>
+    <string name="error_qty">Quantity must be 1 or more</string>
+    <string name="saved">Saved</string>
+
+    <!-- Statistics screen -->
+    <string name="title_stats">Statistics</string>
+    <string name="percent">%1$d%%</string>
+    <string name="stat_bought_label">of the list is already bought</string>
+    <string name="stat_total">Total</string>
+    <string name="stat_bought">Bought</string>
+    <string name="stat_left">Left</string>
+    <string name="stat_costs">Budget</string>
+    <string name="cost_total">Total cost</string>
+    <string name="cost_spent">Already spent</string>
+    <string name="cost_remaining">Still to spend</string>
+    <string name="by_category">By category</string>
+    <string name="no_categories">No items yet</string>
+
+    <!-- Settings screen -->
+    <string name="title_settings">Settings</string>
+    <string name="language">App language</string>
+    <string name="lang_system">System language</string>
+    <string name="about">About</string>
+    <string name="about_text">Shopping List helps you plan purchases: add items, mark what you have bought and keep track of your budget. Data is saved on the device.</string>
+    <string name="version">Version %1$s · Kotlin · Android</string>
+
+    <!-- Categories -->
+    <string name="cat_food">Food</string>
+    <string name="cat_drinks">Drinks</string>
+    <string name="cat_fruits">Fruit &amp; veg</string>
+    <string name="cat_household">Household</string>
+    <string name="cat_hygiene">Hygiene</string>
+    <string name="cat_other">Other</string>
+</resources>

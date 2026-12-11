@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Список покупок</string>
+
+    <!-- Главный экран -->
+    <string name="menu_stats">Статистика</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_clear">Удалить купленные</string>
+    <string name="progress_bought">Куплено: %1$d из %2$d</string>
+    <string name="cost_left">Осталось потратить: %1$s</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_to_buy">Купить</string>
+    <string name="filter_bought">Куплено</string>
+    <string name="empty_title">Список пуст</string>
+    <string name="empty_hint">Нажмите «Добавить», чтобы внести первый товар</string>
+    <string name="add">Добавить</string>
+    <string name="item_details">%1$d × %2$s · %3$s</string>
+    <string name="deleted">«%1$s» удалён</string>
+    <string name="undo">Отменить</string>
+    <string name="cleared">Удалено купленных товаров: %1$d</string>
+
+    <!-- Добавление / редактирование -->
+    <string name="title_add">Новый товар</string>
+    <string name="title_edit">Изменить товар</string>
+    <string name="hint_name">Название товара</string>
+    <string name="hint_qty">Количество</string>
+    <string name="hint_price">Цена</string>
+    <string name="label_category">Категория</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete_title">Удалить товар?</string>
+    <string name="delete_message">«%1$s» будет удалён из списка.</string>
+    <string name="error_name">Введите название товара</string>
+    <string name="error_qty">Количество должно быть не меньше 1</string>
+    <string name="saved">Сохранено</string>
+
+    <!-- Статистика -->
+    <string name="title_stats">Статистика</string>
+    <string name="percent">%1$d%%</string>
+    <string name="stat_bought_label">списка уже куплено</string>
+    <string name="stat_total">Всего</string>
+    <string name="stat_bought">Куплено</string>
+    <string name="stat_left">Осталось</string>
+    <string name="stat_costs">Бюджет</string>
+    <string name="cost_total">Общая стоимость</string>
+    <string name="cost_spent">Уже потрачено</string>
+    <string name="cost_remaining">Ещё потратить</string>
+    <string name="by_category">По категориям</string>
+    <string name="no_categories">Товаров пока нет</string>
+
+    <!-- Настройки -->
+    <string name="title_settings">Настройки</string>
+    <string name="language">Язык приложения</string>
+    <string name="lang_system">Язык системы</string>
+    <string name="about">О приложении</string>
+    <string name="about_text">«Список покупок» помогает планировать покупки: добавляйте товары, отмечайте купленные и следите за бюджетом. Данные сохраняются на устройстве.</string>
+    <string name="version">Версия %1$s · Kotlin · Android</string>
+
+    <!-- Категории -->
+    <string name="cat_food">Продукты</string>
+    <string name="cat_drinks">Напитки</string>
+    <string name="cat_fruits">Фрукты и овощи</string>
+    <string name="cat_household">Для дома</string>
+    <string name="cat_hygiene">Гигиена</string>
+    <string name="cat_other">Другое</string>
+</resources>

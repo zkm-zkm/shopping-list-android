@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сатып алу тізімі</string>
+
+    <!-- Басты экран -->
+    <string name="menu_stats">Статистика</string>
+    <string name="menu_settings">Баптаулар</string>
+    <string name="menu_clear">Сатып алынғандарды өшіру</string>
+    <string name="progress_bought">Сатып алынды: %1$d / %2$d</string>
+    <string name="cost_left">Әлі жұмсалады: %1$s</string>
+    <string name="filter_all">Барлығы</string>
+    <string name="filter_to_buy">Сатып алу</string>
+    <string name="filter_bought">Сатып алынды</string>
+    <string name="empty_title">Тізім бос</string>
+    <string name="empty_hint">Алғашқы тауарды енгізу үшін «Қосу» батырмасын басыңыз</string>
+    <string name="add">Қосу</string>
+    <string name="item_details">%1$d × %2$s · %3$s</string>
+    <string name="deleted">«%1$s» өшірілді</string>
+    <string name="undo">Болдырмау</string>
+    <string name="cleared">Өшірілген тауарлар саны: %1$d</string>
+
+    <!-- Қосу / өңдеу -->
+    <string name="title_add">Жаңа тауар</string>
+    <string name="title_edit">Тауарды өзгерту</string>
+    <string name="hint_name">Тауар атауы</string>
+    <string name="hint_qty">Саны</string>
+    <string name="hint_price">Бағасы</string>
+    <string name="label_category">Санат</string>
+    <string name="save">Сақтау</string>
+    <string name="delete">Өшіру</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="delete_title">Тауарды өшіру керек пе?</string>
+    <string name="delete_message">«%1$s» тізімнен өшіріледі.</string>
+    <string name="error_name">Тауар атауын енгізіңіз</string>
+    <string name="error_qty">Саны 1-ден кем болмауы керек</string>
+    <string name="saved">Сақталды</string>
+
+    <!-- Статистика -->
+    <string name="title_stats">Статистика</string>
+    <string name="percent">%1$d%%</string>
+    <string name="stat_bought_label">тізімнің сатып алынған бөлігі</string>
+    <string name="stat_total">Барлығы</string>
+    <string name="stat_bought">Алынды</string>
+    <string name="stat_left">Қалды</string>
+    <string name="stat_costs">Бюджет</string>
+    <string name="cost_total">Жалпы құны</string>
+    <string name="cost_spent">Жұмсалды</string>
+    <string name="cost_remaining">Әлі жұмсалады</string>
+    <string name="by_category">Санаттар бойынша</string>
+    <string name="no_categories">Әзірге тауар жоқ</string>
+
+    <!-- Баптаулар -->
+    <string name="title_settings">Баптаулар</string>
+    <string name="language">Қосымша тілі</string>
+    <string name="lang_system">Жүйе тілі</string>
+    <string name="about">Қосымша туралы</string>
+    <string name="about_text">«Сатып алу тізімі» сатып алуды жоспарлауға көмектеседі: тауарларды қосыңыз, сатып алынғандарын белгілеңіз және бюджетті бақылаңыз. Деректер құрылғыда сақталады.</string>
+    <string name="version">Нұсқа %1$s · Kotlin · Android</string>
+
+    <!-- Санаттар -->
+    <string name="cat_food">Азық-түлік</string>
+    <string name="cat_drinks">Сусындар</string>
+    <string name="cat_fruits">Жеміс-көкөніс</string>
+    <string name="cat_household">Үйге арналған</string>
+    <string name="cat_hygiene">Гигиена</string>
+    <string name="cat_other">Басқа</string>
+</resources>
